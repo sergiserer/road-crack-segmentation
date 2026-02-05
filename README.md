@@ -109,7 +109,7 @@ It is highly recommended to use **[Miniconda](https://docs.conda.io/en/latest/mi
         ```
     * *The script will output the original image, the confidence heatmap, and the final detection overlay.*
 
-## Dataset & Credits
+## Dataset 
 
 This project was trained using a combination of public research datasets to ensure robustness across different asphalt textures.
 
@@ -123,7 +123,7 @@ This project was trained using a combination of public research datasets to ensu
 * * **Source:** https://github.com/cuilimeng/CrackForest-dataset
 
 
-## Limitations & Future Work
+## Limitations
 
 As a side project/learning experiment, this solution has known constraints:
 
