@@ -80,6 +80,17 @@ The model demonstrates decent performance on the validation set, effectively dis
 
 If you want to test the detection on your own images **without training from scratch**:
 
+0. **Environment Setup (Recommended)**
+It is highly recommended to use **[Miniconda](https://docs.conda.io/en/latest/miniconda.html)** or a virtual environment to manage dependencies and avoid conflicts with your system Python.
+
+   ```bash
+   # Create a new environment with Python 3.9
+   conda create -n road-crack python=3.9
+   
+   # Activate the environment
+   conda activate road-crack
+   ```
+
 1.  **Install Dependencies:**
     ```bash
     pip install torch torchvision opencv-python albumentations segmentation-models-pytorch matplotlib tqdm
