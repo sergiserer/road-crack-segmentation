@@ -59,7 +59,7 @@ The codebase is modularized to separate data handling, training, and inference:
 * Manages the training process with validation checks after every epoch.
 * Implements **Early Stopping** to save the best model weights based on the Intersection over Union (IoU) score, preventing overtraining.
 
-### 4. Advanced Inference (`predict.py`)
+### 4. Inference (`predict.py`)
 * **The Problem:** Resizing a 4K image to 320x320 destroys thin cracks, making them invisible to the AI.
 * **The Solution:** Implements a **Sliding Window** technique.
     * The high-res image is sliced into overlapping tiles (patches) of 320x320.
