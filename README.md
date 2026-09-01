@@ -71,9 +71,10 @@ The codebase is modularized to separate data handling, training, and inference:
 
 The model demonstrates decent performance on the validation set, effectively distinguishing cracks from the road surface in most test cases.
 
-<img width="1919" height="770" alt="output4" src="https://github.com/user-attachments/assets/62e3767d-7df8-480d-bc9e-f22f6deb75a1" />
-
-
+<img src="output/output1.png" width="800"/>
+<img src="output/output2.png" width="800"/>
+<img src="output/output3.png" width="800"/>
+<img src="output/output4.png" width="800"/>
 
 
 ## How to Run 
